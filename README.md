@@ -29,7 +29,6 @@ This code belongs to the companies I built it for, so it is not on GitHub. The p
 
 - [**Book inventory system**](https://github.com/mohamedbashir/book-inventory-system): ASP.NET Core Web API on .NET 8, with JWT sign-in, roles, EF Core and SQL Server.
 - [**EPSON printer status**](https://github.com/mohamedbashir/EPSON-TM-T20X-Console-Print-Status): a C# console app that reads the live status of a TM-T20X receipt printer.
-- [**Portfolio**](https://github.com/mohamedbashir/portfolio): the site itself, in plain HTML, CSS and JavaScript, with no framework.
 - [**Lung and colon cancer diagnosis**](https://github.com/mohamedbashir/Diagnosis-Lung-and-Colon-Cancer-Using-Histopathological-Images): my graduation project, a deep learning model for tissue images. Graded A+.
 
 ## What I work with
