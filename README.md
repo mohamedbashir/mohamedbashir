@@ -1,58 +1,43 @@
-<h1 align="center">👋 Hi, I'm Mohamed Bashir</h1>
-<h3 align="center">Senior Backend Developer | Software Architecture Specialist</h3>
-
-<p align="center">
-  I am a software engineer based in Egypt, passionate about building robust, high-performance enterprise applications. With over three years of experience, I specialize in the .NET ecosystem, delivering clean code and solving complex architectural challenges.
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Mohamed Bashir, Senior .NET backend engineer. A paper plane draws a rose line across the page.">
+</picture>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohamed-basher">
-    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://hashnode.com/@mohamedbasher">
-    <img src="https://img.shields.io/badge/-Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode"/>
-  </a>
-  <a href="mailto:mohamed.basher.daoud@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+**Bashir** is Arabic for the one who brings good news. It is also a fair description of the job: I build the software that carries messages between banks, ministries, trains, taxis and toll gates.
 
----
+I am a Senior Software Engineer at iScore, the Egyptian Credit Bureau, with 5+ years in C# and .NET. Before that I spent four years at TransIT, building transport systems in Egypt.
 
-## 🚀 About Me
+### [See my portfolio](https://mohamedbashir.github.io/portfolio/) &nbsp;·&nbsp; [Read my CV](https://mohamedbashir.github.io/portfolio/cv.html) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/mohamed-basher) &nbsp;·&nbsp; [Email me](mailto:mohamed.basher.daoud@gmail.com)
 
-- 🔭 I’m currently working as a **Senior Backend Developer** at **IScore**.
-- 🌱 I am actively expanding my expertise into Full-Stack development by mastering **Angular** and frontend fundamentals.
-- 💬 Ask me about **.NET Core, C#, Entity Framework Core, RESTful APIs,** and **SQL Server architecture**.
-- ⚡ Fun fact: I am passionate about leveraging technology to solve real-world problems and creating structured, high-performance systems.
+## Systems I have worked on
 
----
+<a href="https://mohamedbashir.github.io/portfolio/#iscore"><img src="assets/credit-score.svg" width="49%" alt="Credit score: a paper post box that takes questions in and sends checked answers out"></a>
+<a href="https://mohamedbashir.github.io/portfolio/#transit"><img src="assets/taxi.svg" width="49%" alt="Taxi booking: a paper model of a taxi"></a>
+<a href="https://mohamedbashir.github.io/portfolio/#transit"><img src="assets/tolls.svg" width="49%" alt="Highway tolls: a paper model of a toll gate"></a>
+<a href="https://mohamedbashir.github.io/portfolio/#transit"><img src="assets/trains.svg" width="49%" alt="Night trains: a paper model of a sleeping train under a moon"></a>
 
-## 🛠️ Tech Stack & Tools
+- **Credit score:** a citizen asks on the Digital Egypt portal and gets the report as a PDF.
+- **Taxi booking:** Capital Taxi tracks drivers live with SignalR and finds the nearest one.
+- **Highway tolls:** the Baghdadi station keeps collecting when the network is down.
+- **Night trains:** cabin and ticket booking for Abela sleeping trains, with online payments.
 
-### Backend & Databases
-![C#](https://img.shields.io/badge/-C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/-.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/-ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Entity Framework Core](https://img.shields.io/badge/-Entity_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/-SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/-Django-092e20?style=for-the-badge&logo=django&logoColor=white)
+This code belongs to the companies I built it for, so it is not on GitHub. The portfolio explains how each system works.
 
-### Frontend (Learning Journey)
-![Angular](https://img.shields.io/badge/-Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+## Code you can read here
 
----
+- [**Book inventory system**](https://github.com/mohamedbashir/book-inventory-system): ASP.NET Core Web API on .NET 8, with JWT sign-in, roles, EF Core and SQL Server.
+- [**EPSON printer status**](https://github.com/mohamedbashir/EPSON-TM-T20X-Console-Print-Status): a C# console app that reads the live status of a TM-T20X receipt printer.
+- [**Portfolio**](https://github.com/mohamedbashir/portfolio): the site itself, in plain HTML, CSS and JavaScript, with no framework.
+- [**Lung and colon cancer diagnosis**](https://github.com/mohamedbashir/Diagnosis-Lung-and-Colon-Cancer-Using-Histopathological-Images): my graduation project, a deep learning model for tissue images. Graded A+.
 
-## 💻 Featured Work
+## What I work with
 
-### [🔬 Diagnosis of Lung and Colon Cancer](https://github.com/mohamedbashir/Diagnosis-Lung-and-Colon-Cancer-Using-Histopathological-Images)
-- **Tech Stack:** Python, Machine Learning, Image Processing 
-- **Description:** Conducted a comprehensive research project focused on diagnosing lung and colon cancer using histopathology images. Developed algorithms that achieved a 90% accuracy rate in cancer detection.
+- **Backend:** C#, .NET 8 and 6, ASP.NET Core Web API, EF Core, SignalR, Background Services
+- **Architecture:** Microservices, API Gateway, Refit, Clean Architecture, SOLID
+- **Data:** SQL Server, Oracle, stored procedures, query optimization
+- **Integration:** Government and B2B APIs, payment gateways, webhooks, JWT, RBAC
+- **Also used:** Python, Django, Angular, NetTopologySuite, Crystal Reports
 
----
-
-<p align="center">
-  <i>"Technology, like art, is a soaring exercise of the human imagination." - Daniel Bell</i>
-</p>
+Open to backend roles, remote or hybrid. [Send me a message](https://mohamedbashir.github.io/portfolio/#contact).
