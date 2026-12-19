@@ -13,12 +13,12 @@ I am a Senior Software Engineer at iScore, the Egyptian Credit Bureau, with 5+ y
 
 ## Systems I have worked on
 
-<a href="https://mohamedbashir.github.io/portfolio/#iscore"><img src="assets/credit-score.svg" width="49%" alt="Credit score: a paper post box that takes questions in and sends checked answers out"></a>
+<a href="https://mohamedbashir.github.io/portfolio/#iscore"><img src="assets/iscore.svg" width="49%" alt="iScore: a paper post box that takes questions in and sends checked answers out"></a>
 <a href="https://mohamedbashir.github.io/portfolio/#transit"><img src="assets/taxi.svg" width="49%" alt="Taxi booking: a paper model of a taxi"></a>
 <a href="https://mohamedbashir.github.io/portfolio/#transit"><img src="assets/tolls.svg" width="49%" alt="Highway tolls: a paper model of a toll gate"></a>
 <a href="https://mohamedbashir.github.io/portfolio/#transit"><img src="assets/trains.svg" width="49%" alt="Night trains: a paper model of a sleeping train under a moon"></a>
 
-- **Credit score:** a citizen asks on the Digital Egypt portal and gets the report as a PDF.
+- **iScore:** banks and courts ask, and the answer comes back from the right authority: credit data, official documents and legal records.
 - **Taxi booking:** Capital Taxi tracks drivers live with SignalR and finds the nearest one.
 - **Highway tolls:** the Baghdadi station keeps collecting when the network is down.
 - **Night trains:** cabin and ticket booking for Abela sleeping trains, with online payments.
